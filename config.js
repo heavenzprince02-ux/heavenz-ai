@@ -1,2 +1,2 @@
-// Set this to your deployed Cloudflare Worker URL, e.g. https://heavenz-ai-api.YOUR-SUBDOMAIN.workers.dev
-window.HEAVENZ_CONFIG = { API_URL: "https://REPLACE-WITH-YOUR-WORKER-URL" };
+// Set this to your deployed Cloudflare Worker URL, ITH-YOUR-WORKER-URL" };
+"[https://heavenz-ai.heavenzprince02.workers.dev](https://heavenz-ai.heavenzprince02.workers.dev)"
